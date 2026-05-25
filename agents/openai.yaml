@@ -1,0 +1,4 @@
+﻿interface:
+  display_name: "Cloud Docs Upload"
+  short_description: "Upload local files to Feishu or WeCom cloud docs"
+  default_prompt: "Convert the selected local file when needed, then upload it to the requested Feishu or WeCom cloud destination."
